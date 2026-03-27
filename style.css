@@ -1,0 +1,78 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0%;
+  padding: 200px;
+  display: flex;
+  justify-content: center;
+  background-image: linear-gradient(to right, pink, blue);
+}
+
+#container {
+  width: 700px;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  background-color: rgb(55, 55, 138);
+  font-family: serif;
+  color: beige;
+  font-weight: 500;
+  gap: 30px;
+  border-radius: 12px;
+}
+
+#container:hover {
+  box-shadow: 3px 3px 30px black;
+  transition: box-shadow 0.8s ease;
+}
+
+#heading {
+  font-family: "Franklin Gothic Medium";
+}
+#heading:hover{
+    color: rgb(223, 116, 169);
+}
+
+#first {
+  display: flex;
+  flex-direction: row;
+  gap: 150px;
+  align-items: center;
+  justify-content: center;
+}
+
+#second {
+  display: flex;
+  flex-direction: row;
+  gap: 95px;
+  align-items: center;
+  justify-content: center;
+}
+#third {
+  display: flex;
+  flex-direction: row;
+  gap: 150px;
+  align-items: center;
+  justify-content: center;
+}
+input ::placeholder {
+  opacity: 0.2;
+  color: black;
+  font-weight: 400;
+}
+
+input{
+    width: 160px;
+    height: 30px;
+}
+input:hover{
+    box-shadow: 2px 3px 15px wheat;
+    transition: rgb(17, 17, 90);
+}
